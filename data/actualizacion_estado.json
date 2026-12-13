@@ -1,17 +1,17 @@
 {
   "en_progreso": false,
   "porcentaje": 100.0,
-  "etapa": "Actualización finalizada con éxito (193 películas totales)",
-  "iniciado": "2026-12-12T03:51:29.970709+00:00",
-  "actualizado": "2026-12-12T03:51:36.201354+00:00",
-  "finalizado": "2026-12-12T03:51:36.201279+00:00",
+  "etapa": "Actualización finalizada con éxito (192 películas totales)",
+  "iniciado": "2026-12-13T02:29:18.964314+00:00",
+  "actualizado": "2026-12-13T02:29:23.196205+00:00",
+  "finalizado": "2026-12-13T02:29:23.196125+00:00",
   "cadenas": {
     "Cinépolis": {
       "estado": "Completado",
       "completados": 1,
       "total": 1,
       "detalle": "22 películas listas",
-      "tiempo_s": 0.81,
+      "tiempo_s": 0.73,
       "activo": false,
       "ok": true,
       "error": null,
@@ -22,7 +22,7 @@
       "completados": 1,
       "total": 1,
       "detalle": "26 películas listas",
-      "tiempo_s": 3.34,
+      "tiempo_s": 1.98,
       "activo": false,
       "ok": true,
       "error": null,
@@ -32,45 +32,45 @@
       "estado": "Completado",
       "completados": 1,
       "total": 1,
-      "detalle": "22 películas listas",
-      "tiempo_s": 5.59,
+      "detalle": "20 películas listas",
+      "tiempo_s": 4.13,
       "activo": false,
       "ok": true,
       "error": null,
-      "peliculas": 22
+      "peliculas": 20
     },
     "Movie Time": {
       "estado": "Completado",
       "completados": 1,
       "total": 1,
-      "detalle": "41 películas listas",
-      "tiempo_s": 6.07,
+      "detalle": "38 películas listas",
+      "tiempo_s": 4.0,
       "activo": false,
       "ok": true,
       "error": null,
-      "peliculas": 41
+      "peliculas": 38
     },
     "UVK": {
       "estado": "Completado",
       "completados": 1,
       "total": 1,
-      "detalle": "26 películas listas",
-      "tiempo_s": 4.16,
+      "detalle": "24 películas listas",
+      "tiempo_s": 3.34,
       "activo": false,
       "ok": true,
       "error": null,
-      "peliculas": 26
+      "peliculas": 24
     },
     "Cineplanet": {
       "estado": "Completado",
       "completados": 1,
       "total": 1,
-      "detalle": "56 películas listas",
-      "tiempo_s": 1.4,
+      "detalle": "62 películas listas",
+      "tiempo_s": 1.05,
       "activo": false,
       "ok": true,
       "error": null,
-      "peliculas": 56
+      "peliculas": 62
     }
   },
   "error": null
