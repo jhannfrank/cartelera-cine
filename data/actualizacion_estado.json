@@ -1,28 +1,28 @@
 {
   "en_progreso": false,
   "porcentaje": 100.0,
-  "etapa": "Actualización finalizada con éxito (53 películas totales)",
-  "iniciado": "2026-12-21T19:59:58.473411+00:00",
-  "actualizado": "2026-12-21T20:00:06.815138+00:00",
-  "finalizado": "2026-12-21T20:00:06.815103+00:00",
+  "etapa": "Actualización finalizada con éxito (107 películas totales)",
+  "iniciado": "2026-12-22T17:46:50.712745+00:00",
+  "actualizado": "2026-12-22T17:46:58.130604+00:00",
+  "finalizado": "2026-12-22T17:46:58.130516+00:00",
   "cadenas": {
     "Cinépolis": {
       "estado": "Completado",
       "completados": 1,
       "total": 1,
-      "detalle": "15 películas listas",
-      "tiempo_s": 0.9,
+      "detalle": "16 películas listas",
+      "tiempo_s": 0.83,
       "activo": false,
       "ok": true,
       "error": null,
-      "peliculas": 15
+      "peliculas": 16
     },
     "Cinemark": {
       "estado": "Completado",
       "completados": 1,
       "total": 1,
       "detalle": "3 películas listas",
-      "tiempo_s": 1.86,
+      "tiempo_s": 1.95,
       "activo": false,
       "ok": true,
       "error": null,
@@ -32,45 +32,45 @@
       "estado": "Completado",
       "completados": 1,
       "total": 1,
-      "detalle": "8 películas listas",
-      "tiempo_s": 8.32,
+      "detalle": "10 películas listas",
+      "tiempo_s": 7.38,
       "activo": false,
       "ok": true,
       "error": null,
-      "peliculas": 8
+      "peliculas": 10
     },
     "Movie Time": {
       "estado": "Completado",
       "completados": 1,
       "total": 1,
-      "detalle": "19 películas listas",
-      "tiempo_s": 6.52,
+      "detalle": "21 películas listas",
+      "tiempo_s": 5.99,
       "activo": false,
       "ok": true,
       "error": null,
-      "peliculas": 19
+      "peliculas": 21
     },
     "UVK": {
       "estado": "Completado",
       "completados": 1,
       "total": 1,
       "detalle": "8 películas listas",
-      "tiempo_s": 5.38,
+      "tiempo_s": 2.36,
       "activo": false,
       "ok": true,
       "error": null,
       "peliculas": 8
     },
     "Cineplanet": {
-      "estado": "Error de extracción",
-      "completados": 0,
+      "estado": "Completado",
+      "completados": 1,
       "total": 1,
-      "detalle": "HTTP Error 403: Forbidden",
-      "tiempo_s": 0.14,
+      "detalle": "49 películas listas",
+      "tiempo_s": 1.37,
       "activo": false,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden",
-      "peliculas": 0
+      "ok": true,
+      "error": null,
+      "peliculas": 49
     }
   },
   "error": null
