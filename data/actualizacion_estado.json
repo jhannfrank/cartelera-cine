@@ -1,17 +1,17 @@
 {
   "en_progreso": false,
   "porcentaje": 100.0,
-  "etapa": "Actualización finalizada con éxito (106 películas totales)",
-  "iniciado": "2026-12-24T17:29:24.577194+00:00",
-  "actualizado": "2026-12-24T17:29:32.299790+00:00",
-  "finalizado": "2026-12-24T17:29:32.299632+00:00",
+  "etapa": "Actualización finalizada con éxito (111 películas totales)",
+  "iniciado": "2026-12-24T23:18:31.671563+00:00",
+  "actualizado": "2026-12-24T23:18:39.024466+00:00",
+  "finalizado": "2026-12-24T23:18:39.024383+00:00",
   "cadenas": {
     "Cinépolis": {
       "estado": "Completado",
       "completados": 1,
       "total": 1,
       "detalle": "11 películas listas",
-      "tiempo_s": 0.4,
+      "tiempo_s": 0.97,
       "activo": false,
       "ok": true,
       "error": null,
@@ -22,7 +22,7 @@
       "completados": 1,
       "total": 1,
       "detalle": "6 películas listas",
-      "tiempo_s": 1.29,
+      "tiempo_s": 3.13,
       "activo": false,
       "ok": true,
       "error": null,
@@ -32,30 +32,30 @@
       "estado": "Completado",
       "completados": 1,
       "total": 1,
-      "detalle": "12 películas listas",
-      "tiempo_s": 7.64,
+      "detalle": "14 películas listas",
+      "tiempo_s": 7.28,
       "activo": false,
       "ok": true,
       "error": null,
-      "peliculas": 12
+      "peliculas": 14
     },
     "Movie Time": {
       "estado": "Completado",
       "completados": 1,
       "total": 1,
-      "detalle": "24 películas listas",
-      "tiempo_s": 6.69,
+      "detalle": "26 películas listas",
+      "tiempo_s": 7.01,
       "activo": false,
       "ok": true,
       "error": null,
-      "peliculas": 24
+      "peliculas": 26
     },
     "UVK": {
       "estado": "Completado",
       "completados": 1,
       "total": 1,
       "detalle": "10 películas listas",
-      "tiempo_s": 2.12,
+      "tiempo_s": 2.91,
       "activo": false,
       "ok": true,
       "error": null,
@@ -65,12 +65,12 @@
       "estado": "Completado",
       "completados": 1,
       "total": 1,
-      "detalle": "43 películas listas",
-      "tiempo_s": 0.37,
+      "detalle": "44 películas listas",
+      "tiempo_s": 1.77,
       "activo": false,
       "ok": true,
       "error": null,
-      "peliculas": 43
+      "peliculas": 44
     }
   },
   "error": null
